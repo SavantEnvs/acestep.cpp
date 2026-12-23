@@ -1,0 +1,4 @@
+bpm: 90
+duration: 12.5
+</think>
+La la la <|endoftext|> end

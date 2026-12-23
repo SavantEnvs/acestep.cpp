@@ -1,0 +1,12 @@
+<think>
+bpm: 120
+caption: An upbeat pop song with guitar
+duration: 30
+keyscale: C major
+language: en
+timesignature: 4
+</think>
+[verse]
+Hello world, the sun is shining
+[chorus]
+We sing together, café ♪

@@ -1,0 +1,9 @@
+project: savantenvs/acestep.cpp
+target: fuzz_mp3enc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_mp3enc/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mp3enc
+    libfuzzer: true
+    timeout: 30

@@ -1,0 +1,9 @@
+project: savantenvs/acestep.cpp
+target: fuzz_audio_read
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_audio_read/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_audio_read
+    libfuzzer: true
+    timeout: 30
